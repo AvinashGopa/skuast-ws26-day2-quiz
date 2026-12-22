@@ -2,7 +2,7 @@
 
 SKUAST-Kashmir × Avyagraha Winter School on AI-Driven Scientific Computing and Data Analytics for Climate-Smart Agriculture.
 
-Day 2: lists, tuples, dictionaries, sets, conditions, loops, functions and NumPy. 30 multiple-choice questions, 20-minute timer, auto-submit, score and answer review after submission.
+Day 2: conditions, loops, functions and NumPy. 30 multiple-choice questions, 20-minute timer, auto-submit, score and answer review after submission.
 
 Quiz: https://avinashgopa.github.io/skuast-ws26-day2-quiz/
 
